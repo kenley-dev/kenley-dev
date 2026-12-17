@@ -45,3 +45,6 @@ Hey, I'm Kenley! I'm a **Mechatronics Engineering** student at the **University 
 ## Learning...
 
 ![OpenCV](https://img.shields.io/badge/opencv-%235C3EE8.svg?style=for-the-badge&logo=opencv&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-181717.svg?style=for-the-badge&logo=gitlab&logoColor=FC6D26)
+![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
+![Nav2](https://img.shields.io/badge/Nav2-22314E.svg?style=for-the-badge&logo=ros&logoColor=white)
