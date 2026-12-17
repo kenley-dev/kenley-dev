@@ -1,6 +1,6 @@
 # About Me
 
-Hey, I'm Kenley! I'm a **Mechatronics Engineering** student at the **University of Waterloo** who's passionate about intelligent systems. I'm currently **developing skills in hardware prototyping, robotics software, control systems, and AI** to explore the variety of meaningful problems waiting to be solved at the intersection of **robotics** and **physical AI.**
+Hey, I'm Kenley! I'm a **Mechatronics Engineering** student at the **University of Waterloo** who's passionate about intelligent systems. I'm currently **developing skills in hardware prototyping, robotics software, control systems, and AI integrations** to explore the variety of meaningful problems waiting to be solved at the intersection of **robotics** and **AI.**
 
 ## LinkedIn & Resume
 
