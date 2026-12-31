@@ -38,15 +38,14 @@ Hey, I'm Kenley! I'm a **Mechatronics Engineering** student at the **University 
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Foxglove](https://img.shields.io/badge/Foxglove-%236C5CE7.svg?style=for-the-badge&logo=foxglove&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-181717.svg?style=for-the-badge&logo=gitlab&logoColor=FC6D26)
 ![Excel VBA](https://img.shields.io/badge/Excel%20VBA-%23217346.svg?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
 ---
 
 ## Learning...
-
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Foxglove](https://img.shields.io/badge/Foxglove-%236C5CE7.svg?style=for-the-badge&logo=foxglove&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/opencv-%235C3EE8.svg?style=for-the-badge&logo=opencv&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
 ![Nav2](https://img.shields.io/badge/Nav2-22314E.svg?style=for-the-badge&logo=ros&logoColor=white)
